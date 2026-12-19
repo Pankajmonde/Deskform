@@ -10,8 +10,11 @@
 | Filters, sort, quantities and variants | PASS | Browser test exercised these controls and coupon removal. |
 | Keyboard dialog | PASS | Escape dismissal and focus restoration passed; a comprehensive accessibility audit remains. |
 | Product images | PASS | Twelve product-specific generated images are local. Finishes are illustrative. |
-| Responsive widths and accessibility | NEEDS FIX | Full checks at 360, 768 and 1024px, screen-reader testing and contrast audit remain. |
-| Required automated coverage | NEEDS FIX | Browser tests do not cover every payment method, duplicate submission and all requested edge cases. |
+| Responsive widths | PASS | Browser tests checked for horizontal overflow across all five screens at 360, 390, 768, 1024 and 1440px. |
+| Automated accessibility | PASS | Axe scans passed on the five screens and variant dialog; keyboard Escape and focus restoration passed. Automated checks are not a substitute for assistive-technology testing. |
+| Payment and duplicate submission | PASS | Browser tests completed Visa, Mastercard, RuPay, UPI, net banking and COD; checked retry, COD eligibility and duplicate submission. |
+| Remaining manual accessibility | NOT TESTED | Screen-reader testing with a human operator remains outstanding. |
 | Screenshots | PASS | Desktop and mobile captures exist for all five screens and were regenerated after the latest image change. |
-| Walkthrough, public repository and live deployment | NOT TESTED | Not created or verified. |
-| Final design audit | NEEDS FIX | Initial screenshot review found duplicate-looking stands, external image failures and a translucent sticky control; these were addressed. A full five-screen audit remains. |
+| Walkthrough | PASS | `walkthrough/deskform-demo.mp4` records the shopping flow; ffprobe reports 71 seconds. The recording is silent. |
+| Public repository and live deployment | NOT TESTED | User will create the GitHub repository and handle Vercel. |
+| Design review | PASS | See `DESIGN_AUDIT.md` for five identified issues, corrections and remaining limitations. |

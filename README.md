@@ -2,6 +2,10 @@
 
 A fictional workspace accessories shop built for the Quickeee engineering assignment. All addresses, products, offers and payments are demos; no payment service is contacted.
 
+![Desktop catalogue](screenshots/desktop-listing.png)
+
+[Watch the silent 71-second demo walkthrough](walkthrough/deskform-demo.mp4). Screenshots for all five screens at desktop and mobile sizes are in `screenshots/`.
+
 ## Setup
 
 Requires Node.js and Google Chrome for browser tests. Run `npm install`, then `npm run dev`. Run `npm run build` for a production build, `npm test` for unit tests, `npm run lint` for linting and `npm run test:e2e` for browser tests. Browser tests also regenerate the desktop and mobile screenshots in `screenshots/`.
@@ -22,7 +26,7 @@ UPI app selections are simulated. Enter `demo@upi` for a successful manual UPI p
 
 ## Current limitations
 
-This is an unfinished implementation. Mobile sticky actions, full requested automated coverage, a complete accessibility and responsive audit, and a 1–2 minute walkthrough remain outstanding. No deployment or repository URL has been verified. Test and build status must be checked in the current environment before submission.
+The walkthrough is silent and demonstrates a single UPI flow. Automated accessibility checks do not replace testing with assistive technology. Product images are illustrative and do not change with the selected finish. The catalogue images are large PNGs; production deployment would benefit from conversion to optimized formats. No deployment or public repository URL has been verified.
 
 ## Credits
 
