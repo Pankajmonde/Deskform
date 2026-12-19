@@ -5,7 +5,7 @@ import { couponDiscount, calculateTotals } from './lib/pricing';
 export type Item = { id:string; variant:string; quantity:number };
 export type Order = { id:string; date:string; method:string; items:{id:string;name:string;variant:string;quantity:number;price:number}[]; payable:number };
 type State = { items:Item[]; coupon:string | null; order:Order | null; notice:string; add:(id:string,variant:string)=>void; quantity:(id:string,variant:string,n:number)=>void; changeVariant:(id:string,old:string,next:string)=>void; remove:(id:string,variant:string)=>void; apply:(code:string|null)=>void; complete:(order:Order)=>void; reset:()=>void };
-const valid = (items:Item[]) => items.filter(i => products.some(p => p.id === i.id && p.variants.includes(i.variant)) && Number.isInteger(i.quantity) && i.quantity >= 1 && i.quantity <= 10);
+const valid = (items:Item[]) => items.filter(i => i && typeof i === 'object' && products.some(p => p.id === i.id && p.variants.includes(i.variant)) && Number.isInteger(i.quantity) && i.quantity >= 1 && i.quantity <= 10);
 export const lines = (items:Item[]) => items.flatMap(i => { const p=products.find(p=>p.id===i.id); return p ? [{...p,variant:i.variant,quantity:i.quantity}] : []; });
 const revalidate = (items:Item[], code:string|null) => { const c=coupons.find(c=>c.code===code); return c && couponDiscount(c,calculateTotals(lines(items)).subtotal)>0 ? code : null; };
 export const useShop = create<State>()(persist((set)=>({items:[],coupon:null,order:null,notice:'',

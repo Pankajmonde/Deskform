@@ -10,7 +10,7 @@ test('shop, persist bag, apply offer and complete a demo order', async ({ page }
   await page.getByRole('link', { name: 'View offers' }).click();
   await page.getByLabel('Coupon code').fill('first100');
   await page.getByRole('button', { name: 'Apply code' }).click();
-  await expect(page.getByText('FIRST100 applied')).toBeVisible();
+  await expect(page.getByText('FIRST100 applied', { exact: true })).toBeVisible();
   await page.getByRole('link', { name: 'Continue to checkout' }).click();
   await page.getByLabel('UPI', { exact: true }).check();
   await page.getByLabel('UPI ID').fill('demo@upi');
