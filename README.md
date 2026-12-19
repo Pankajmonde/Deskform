@@ -4,7 +4,9 @@ A fictional workspace accessories shop built for the Quickeee engineering assign
 
 ## Setup
 
-Requires Node.js. Run `npm install`, then `npm run dev`. Run `npm run build` for a production build and `npm test` for unit tests. Vercel can deploy the Vite build; `vercel.json` rewrites application routes to the entry point.
+Requires Node.js and Google Chrome for browser tests. Run `npm install`, then `npm run dev`. Run `npm run build` for a production build, `npm test` for unit tests, `npm run lint` for linting and `npm run test:e2e` for browser tests. Browser tests also regenerate the desktop and mobile screenshots in `screenshots/`.
+
+To prepare a Vercel deployment, import the Git repository into Vercel, select the Vite framework preset, set the build command to `npm run build` and the output directory to `dist`. `vercel.json` rewrites application routes to the entry point. No environment variables or backend are required. A public repository and live deployment have not yet been created or verified.
 
 ## Architecture
 
@@ -16,12 +18,12 @@ Delivery is free when the merchandise subtotal before coupons is strictly greate
 
 ## Demo payments
 
-UPI app selections are simulated. Enter `demo@upi` for a successful manual UPI payment or `fail@upi` to exercise retry. Card checkout accepts only the autofilled fictional Visa fixture. Net banking and COD are simulated. Never enter real payment details.
+UPI app selections are simulated. Enter `demo@upi` for a successful manual UPI payment or `fail@upi` to exercise retry. Card checkout accepts only the built-in fictional Visa, Mastercard and RuPay fixtures; select an autofill button to try one. Net banking and COD are simulated. Never enter real payment details.
 
 ## Current limitations
 
-This is an unfinished implementation. Product image selection and licensing need verification, keyboard focus management in the variant dialog needs improvement, and mobile sticky actions, skeleton loading, full card fixtures, automated browser tests, screenshots and a walkthrough are outstanding. No deployment or repository URL has been verified. Test and build status must be checked in the current environment before submission.
+This is an unfinished implementation. Mobile sticky actions, full requested automated coverage, a complete accessibility and responsive audit, and a 1–2 minute walkthrough remain outstanding. No deployment or repository URL has been verified. Test and build status must be checked in the current environment before submission.
 
 ## Credits
 
-Typography references Google Fonts (Space Grotesk and Manrope). Icons use Lucide. Product images currently reference Unsplash URLs; individual image suitability and licensing must be reviewed and recorded before submission.
+Typography references Google Fonts (Space Grotesk and Manrope). Icons use Lucide. The fictional product photographs in `public/products/` were generated with OpenAI's built-in image generation tool for this project. Prompt pattern: “realistic square e-commerce studio product photograph of [product], centered and isolated on a warm light gray background, soft natural side lighting, contemporary understated industrial design, no text, no logo, no people, no extra objects.” The revised monitor riser prompt specified a compact matte silver aluminum inverted-U form, with no wood. The photographed variants are illustrative rather than exact depictions of every finish.

@@ -9,7 +9,7 @@
     "test": "vitest run tests/unit",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src tests",
-    "test:e2e": "playwright test"
+    "test:e2e": "node scripts/run-e2e.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",

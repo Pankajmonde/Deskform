@@ -4,12 +4,14 @@
 | --- | --- | --- |
 | Production build and TypeScript | PASS | `npm run build` completed successfully. |
 | Lint | PASS | `npm run lint` completed successfully. |
-| Pricing unit checks | PASS | Six Vitest tests pass, covering totals, coupon cap and expiry, delivery and COD boundaries. |
-| Full desktop checkout flow | NEEDS FIX | Playwright reached coupon application on its first run; its selector was corrected. The rerun did not finish and was stopped. |
-| Mobile checkout and responsive widths | NOT TESTED | Browser verification remains outstanding. |
-| Accessibility | NEEDS FIX | Variant dialog still needs focus trapping and restoration; keyboard and screen-reader testing remains outstanding. |
-| Product photography | NEEDS FIX | Current remote placeholders are not verified as accurate product-specific images or individually credited. |
-| Card methods | NEEDS FIX | Only one fictional Visa fixture is accepted; Mastercard and RuPay fixtures remain to be implemented. |
-| Complete required automated coverage | NEEDS FIX | Only six unit tests and one unfinished browser flow exist; the rest of the requested cases remain. |
-| Screenshots, walkthrough, public repository and live deployment | NOT TESTED | Not created or verified. |
-| Final design audit | NOT TESTED | All five screens still require visual review and refinement. |
+| Unit checks | PASS | Eleven tests passed for pricing, validation, quantity and variant merging, coupon replacement and invalidation, and best-offer selection. |
+| Desktop shopping flow | PASS | Playwright exercised a variant, persistent bag, coupon, UPI payment, receipt and reset. |
+| Mobile payment recovery | PASS | At 390px Playwright exercised failure, retained bag and successful retry. |
+| Filters, sort, quantities and variants | PASS | Browser test exercised these controls and coupon removal. |
+| Keyboard dialog | PASS | Escape dismissal and focus restoration passed; a comprehensive accessibility audit remains. |
+| Product images | PASS | Twelve product-specific generated images are local. Finishes are illustrative. |
+| Responsive widths and accessibility | NEEDS FIX | Full checks at 360, 768 and 1024px, screen-reader testing and contrast audit remain. |
+| Required automated coverage | NEEDS FIX | Browser tests do not cover every payment method, duplicate submission and all requested edge cases. |
+| Screenshots | PASS | Desktop and mobile captures exist for all five screens and were regenerated after the latest image change. |
+| Walkthrough, public repository and live deployment | NOT TESTED | Not created or verified. |
+| Final design audit | NEEDS FIX | Initial screenshot review found duplicate-looking stands, external image failures and a translucent sticky control; these were addressed. A full five-screen audit remains. |
