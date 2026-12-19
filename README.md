@@ -26,7 +26,9 @@ UPI app selections are simulated. Enter `demo@upi` for a successful manual UPI p
 
 ## Current limitations
 
-The walkthrough is silent and demonstrates a single UPI flow. Automated accessibility checks do not replace testing with assistive technology. Product images are illustrative and do not change with the selected finish. The catalogue images are large PNGs; production deployment would benefit from conversion to optimized formats. No deployment or public repository URL has been verified.
+The walkthrough is silent and demonstrates a single UPI flow. Automated accessibility checks do not replace testing with assistive technology. Product images are illustrative and do not change with the selected finish. The catalogue serves local 800px WebP images; the original PNGs remain available for compatibility with older cached versions of the application.
+
+The image deployment test can be run with `DESKFORM_LIVE_TEST=1` and `DESKFORM_EXTERNAL_SERVER=1` using Playwright. It creates a fresh browser context, disables the browser cache through request routing, and checks every image's HTTP status, content type, origin and decoded width. Run `node scripts/test-production-images.mjs` after a build to perform the same checks against the local production output.
 
 ## Credits
 

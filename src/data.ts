@@ -15,7 +15,7 @@ export const products: Product[] = [
     category: "Keyboards",
     price: 649900,
     mrp: 799900,
-    image: "/products/keyboard.png",
+    image: "/products/keyboard.webp",
     variants: ["Chalk / tactile", "Graphite / linear"],
   },
   {
@@ -24,7 +24,7 @@ export const products: Product[] = [
     category: "Accessories",
     price: 189900,
     mrp: 249900,
-    image: "/products/mouse.png",
+    image: "/products/mouse.webp",
     variants: ["Graphite", "Cloud"],
   },
   {
@@ -33,7 +33,7 @@ export const products: Product[] = [
     category: "Desk essentials",
     price: 119900,
     mrp: 149900,
-    image: "/products/mat.png",
+    image: "/products/mat.webp",
     variants: ["Moss", "Stone", "Black"],
   },
   {
@@ -42,7 +42,7 @@ export const products: Product[] = [
     category: "Stands",
     price: 229900,
     mrp: 299900,
-    image: "/products/stand.png",
+    image: "/products/stand.webp",
     variants: ["Silver", "Black"],
   },
   {
@@ -51,7 +51,7 @@ export const products: Product[] = [
     category: "Stands",
     price: 349900,
     mrp: 429900,
-    image: "/products/riser-aluminum.png",
+    image: "/products/riser-aluminum.webp",
     variants: ["Silver", "Black"],
   },
   {
@@ -60,7 +60,7 @@ export const products: Product[] = [
     category: "Lighting",
     price: 279900,
     mrp: 349900,
-    image: "/products/lamp.png",
+    image: "/products/lamp.webp",
     variants: ["Black", "White"],
   },
   {
@@ -69,7 +69,7 @@ export const products: Product[] = [
     category: "Accessories",
     price: 49900,
     mrp: 69900,
-    image: "/products/cable.png",
+    image: "/products/cable.webp",
     variants: ["Black", "Stone"],
   },
   {
@@ -78,7 +78,7 @@ export const products: Product[] = [
     category: "Stands",
     price: 129900,
     mrp: 169900,
-    image: "/products/headphone.png",
+    image: "/products/headphone.webp",
     variants: ["Black", "Silver"],
   },
   {
@@ -87,7 +87,7 @@ export const products: Product[] = [
     category: "Desk essentials",
     price: 89900,
     mrp: 119900,
-    image: "/products/tray.png",
+    image: "/products/tray.webp",
     variants: ["Stone", "Charcoal"],
   },
   {
@@ -96,7 +96,7 @@ export const products: Product[] = [
     category: "Desk essentials",
     price: 99900,
     mrp: 129900,
-    image: "/products/wrist.png",
+    image: "/products/wrist.webp",
     variants: ["Stone", "Black"],
   },
   {
@@ -105,7 +105,7 @@ export const products: Product[] = [
     category: "Accessories",
     price: 159900,
     mrp: 199900,
-    image: "/products/timer.png",
+    image: "/products/timer.webp",
     variants: ["White", "Black"],
   },
   {
@@ -114,7 +114,7 @@ export const products: Product[] = [
     category: "Stands",
     price: 429900,
     mrp: 549900,
-    image: "/products/shelf.png",
+    image: "/products/shelf.webp",
     variants: ["Oak", "Walnut"],
   },
 ];

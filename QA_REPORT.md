@@ -9,7 +9,7 @@
 | Mobile payment recovery | PASS | At 390px Playwright exercised failure, retained bag and successful retry. |
 | Filters, sort, quantities and variants | PASS | Browser test exercised these controls and coupon removal. |
 | Keyboard dialog | PASS | Escape dismissal and focus restoration passed; a comprehensive accessibility audit remains. |
-| Product images | PASS | Twelve product-specific generated images are local. Finishes are illustrative. |
+| Product images | PASS | Twelve product-specific generated WebP images are local. The production build passed a fresh-session, cache-disabled test with 12 HTTP 200 responses and decoded images. The live deployment must be rechecked after publishing this change. Finishes are illustrative. |
 | Responsive widths | PASS | Browser tests checked for horizontal overflow across all five screens at 360, 390, 768, 1024 and 1440px. |
 | Automated accessibility | PASS | Axe scans passed on the five screens and variant dialog; keyboard Escape and focus restoration passed. Automated checks are not a substitute for assistive-technology testing. |
 | Payment and duplicate submission | PASS | Browser tests completed Visa, Mastercard, RuPay, UPI, net banking and COD; checked retry, COD eligibility and duplicate submission. |
